@@ -28,7 +28,7 @@ A Flask-based web application that automates database design from natural langua
    ```
 3. **🔑 Configuration:**
    Open `app.py` and configure your credentials:
-   *   Set `GEMINI_API_KEY` to your valid Google Gemini API key.
+   *   Set `GEMINI_API_KEY` to your valid Google Gemini API key. Keep it local: never commit `app.py` with a real key in it.
    *   Update the `DB_CONFIG` dictionary with your MySQL hosting details (`host`, `user`, `password`, `database`).
 4. **🏃‍♂️ Run the Application:**
    ```bash
@@ -69,7 +69,7 @@ Google Gemini yapay zekasını kullanarak metinsel gereksinimlerden otomatik ver
    ```
 3. **🔑 Ayarları Yapılandırın:**
    `app.py` dosyasını açarak API ve veritabanı ayarlarını güncelleyin:
-   *   `GEMINI_API_KEY` değişkenine kendi Google Gemini API anahtarınızı girin.
+   *   `GEMINI_API_KEY` değişkenine kendi Google Gemini API anahtarınızı girin. Anahtar yalnızca bilgisayarınızda kalsın: gerçek anahtar içeren `app.py` dosyasını asla commit etmeyin.
    *   `DB_CONFIG` sözlüğünü MySQL sunucu bilgilerinize göre (`host`, `user`, `password`, `database`) düzenleyin.
 4. **🏃‍♂️ Uygulamayı Başlatın:**
    ```bash
